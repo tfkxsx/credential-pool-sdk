@@ -4,16 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "credential-pool-sdk"
-version = "0.1.0"
+version = "1.0.0"
 description = "High-concurrency Redis-backed credential pool SDK."
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [
-  { name = "tf" }
+  { name = "tfkxsx" }
 ]
 dependencies = [
   "redis>=5.0.0",
 ]
+
+[project.urls]
+Repository = "https://github.com/tfkxsx/credential-pool-sdk"
 
 [project.optional-dependencies]
 dev = [
